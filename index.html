@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Golden Elegance</title>
+
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <header>
+        <img src="foro1.png" alt="Logo da Loja">
+    </header>
+
+    <div class="titulo">
+        <h1>Bem-vindo à Golden Elegance</h1>
+    </div>
+
+
+    <nav>
+        <ul>
+            <li>Início</li>
+            <li>Produtos</li>
+            <li>Carrinho</li>
+        </ul>
+    </nav>
+
+
+    <main>
+
+     
+        <section class="produtos">
+            <h2>Produtos</h2>
+
+            <div class="Produto1">
+
+                <div class="card">
+                    <img src="base.jpg">
+                    <h3>Base Dior</h3>
+                    <p>R$ 260,00</p>
+                    <button onclick="adicionar('Base Dior', 260, 'base.jpg')">Adicionar</button>
+                </div>
+
+                <div class="card">
+                    <img src="brilho.jpg">
+                    <h3>Brilho Labial Dior</h3>
+                    <p>R$ 150,00</p>
+                    <button onclick="adicionar('Brilho Labial Dior', 150, 'brilho.jpg')">Adicionar</button>
+                </div>
+
+                <div class="card">
+                    <img src="blush.webp">
+                    <h3>Blush em Bastão Dior</h3>
+                    <p>R$ 150,00</p>
+                    <button onclick="adicionar('Blush Dior', 150, 'blush.webp')">Adicionar</button>
+                </div>
+
+                <div class="card">
+                    <img src="corretivo.jpg">
+                    <h3>Corretivo Dior</h3>
+                    <p>R$ 150,00</p>
+                    <button onclick="adicionar('Corretivo Dior', 150, 'corretivo.jpg')">Adicionar</button>
+                </div>
+
+                <div class="card">
+                    <img src="iluminador.jpg">
+                    <h3>Iluminador Dior</h3>
+                    <p>R$ 160,00</p>
+                    <button onclick="adicionar('Iluminador Dior', 160, 'iluminador.jpg')">Adicionar</button>
+                </div>
+
+                <div class="card">
+                    <img src="pó.jpg    ">
+                    <h3>Pó Compacto Dior</h3>
+                    <p>R$ 180,00</p>
+                    <button onclick="adicionar('Pó Dior', 180, 'pó.jpg')">Adicionar</button>
+                </div>
+
+            </div>
+        </section>
+
+      
+        <section id="carrinho">
+            <h2>Carrinho</h2>
+            <div id="lista-carrinho"></div>
+            <p>Total: R$ <span id="total">0</span></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p><strong>Golden Elegance</strong></p>
+        <p>Realçando sua beleza com sofisticação</p>
+        <p>© 2026 - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
